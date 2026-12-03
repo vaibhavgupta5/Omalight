@@ -99,6 +99,7 @@ The popup has its own target, which only exists while the icon is on the bar: `o
 ## Limits
 
 - The popup opens only while the icon is on the bar.
+- Under a replacement bar (a cloned `omarchy.bar`), Omarchy gives widgets no access to plugin services, so the icon drives the light over its own IPC instead. It then checks the light's state every 10 seconds, or every 1.5 seconds while the popup is open.
 - The light draws over fullscreen apps too, because it is an overlay. There is no hide-on-fullscreen option yet.
 - Your old screen brightness is not restored when the light turns off.
 
